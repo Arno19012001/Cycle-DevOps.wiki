@@ -34,7 +34,6 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
 - **Activités** :
   - Gestion des versions avec des stratégies comme Blue/Green Deployment ou Canary Releases.
   - Coordination avec les équipes pour s'assurer que la livraison est sans interruption.
-- **Outils courants** : Jenkins, GitLab CI/CD, Spinnaker.
 
 ## 6. Déploiement (Deploy)
 - **Objectif** : Mettre le logiciel en production ou dans des environnements intermédiaires.
