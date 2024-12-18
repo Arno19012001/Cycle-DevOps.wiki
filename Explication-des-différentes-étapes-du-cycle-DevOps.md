@@ -22,7 +22,6 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
 - **Activités** :
   - Automatisation des builds avec des outils CI/CD.
   - Gestion des dépendances et de la compatibilité.
-- **Outils courants** : Jenkins, CircleCI, Travis CI, Maven, Gradle.
 
 ## 4. Tests (Test)
 - **Objectif** : Vérifier la qualité et la fiabilité du code.
