@@ -16,7 +16,6 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
   - Écriture de code dans des langages comme Python, Java, ou JavaScript.
   - Gestion de versions avec des outils comme Git.
   - Revue de code pour maintenir la qualité.
-- **Outils courants** : Git, GitHub, GitLab, Bitbucket.
 
 ## 3. Construction (Build)
 - **Objectif** : Compiler le code et générer des artefacts exécutables.
