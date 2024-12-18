@@ -40,14 +40,12 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
 - **Activités** :
   - Utilisation de l'infrastructure-as-code (IaC) pour garantir des déploiements reproductibles.
   - Surveillance en temps réel après le déploiement pour détecter les anomalies.
-- **Outils courants** : Docker, Kubernetes, Terraform, Ansible.
 
 ## 7. Exploitation (Operate)
 - **Objectif** : Assurer la disponibilité et la performance du logiciel en production.
 - **Activités** :
   - Gestion des incidents et des pannes.
   - Surveillance des logs et métriques pour prévenir les problèmes.
-- **Outils courants** : Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana).
 
 ## 8. Surveillance (Monitor)
 - **Objectif** : Collecter des données pour l'analyse et l'amélioration continue.
