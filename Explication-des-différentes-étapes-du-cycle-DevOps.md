@@ -52,7 +52,6 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
 - **Activités** :
   - Surveillance des indicateurs clés (KPIs) comme le temps de réponse ou le taux d'erreur.
   - Feedback aux développeurs pour ajuster et améliorer le produit.
-- **Outils courants** : Nagios, Datadog, Splunk.
 
 ---
 
