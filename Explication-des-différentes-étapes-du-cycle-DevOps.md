@@ -28,7 +28,6 @@ Le cycle DevOps est une méthodologie qui favorise la collaboration entre les é
 - **Activités** :
   - Exécution de tests unitaires, d'intégration, fonctionnels et de performance.
   - Mise en place de pipelines automatisés pour tester en continu.
-- **Outils courants** : Selenium, JUnit, TestNG, Cypress.
 
 ## 5. Releases (Release)
 - **Objectif** : Préparer et déployer une version stable en production.
